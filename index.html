@@ -53,19 +53,29 @@
     <button class="refresh" onclick="location.reload()">🔄 Actualizar</button>
   </header>
   <div class="tabs">
-    <button class="tab active" onclick="go(0)">Para ti <span class="badge">1</span></button>
-    <button class="tab" onclick="go(1)">Todas <span class="badge">37</span></button>
+    <button class="tab active" onclick="go(0)">Para ti <span class="badge">3</span></button>
+    <button class="tab" onclick="go(1)">Todas <span class="badge">42</span></button>
     <button class="tab" onclick="go(2)">Mi perfil</button>
   </div>
 
   <div class="panel active">
     <div class="install" id="ins"><span>📲 <b>Agrégala a tu pantalla de inicio</b></span><button id="insBtn">Instalar</button></div>
-    <div class="status">● <b>37 cargos cargados</b> · 22-12-2026, 01:39 pm</div>
+    <div class="status">● <b>42 cargos cargados</b> · 22-12-2026, 08:42 pm</div>
     <div class="stats">
-      <div class="stat"><div class="n">1</div><div class="l">Calzan con tu perfil</div></div>
-      <div class="stat"><div class="n">37</div><div class="l">Publicadas ≤7 días</div></div>
+      <div class="stat"><div class="n">3</div><div class="l">Calzan con tu perfil</div></div>
+      <div class="stat"><div class="n">42</div><div class="l">Publicadas ≤7 días</div></div>
     </div>
     
+      <div class="job">
+        <h3>Especialista Integración Pleno</h3><div class="dept">Gerencia de Operaciones y Tecnología</div>
+        <div class="meta"><span class="chip">📍 Las Condes</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span><span class="chip rem">🏠 4 días remotos</span></div>
+        <a class="link" href="https://trabajaenbci.cl/offers/proceso/39532" target="_blank" rel="noopener">Ver oferta ↗</a>
+      </div>
+      <div class="job">
+        <h3>SOCIO NEGOCIO GESTION PERSONAS SENIOR</h3><div class="dept">GESTION DE PERSONAS - AREAS SOCIO DE NEGOCIO</div>
+        <div class="meta"><span class="chip">📍 Las Condes</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span><span class="chip rem">🏠 3 días remotos</span></div>
+        <a class="link" href="https://trabajaenbci.cl/offers/proceso/39583" target="_blank" rel="noopener">Ver oferta ↗</a>
+      </div>
       <div class="job">
         <h3>Gestor Protección de Datos (Reemplazo Pre y Post Natal)</h3><div class="dept">RIESGO CORPORATIVO</div>
         <div class="meta"><span class="chip">📍 Las Condes</span><span class="chip">5 días</span><span class="chip hot">🔥 Reciente</span><span class="chip rem">🏠 3 días remotos</span></div>
@@ -76,6 +86,31 @@
   <div class="panel">
     <input class="search" id="q" placeholder="Buscar cargo o ciudad..." oninput="filtrar()">
     <div id="all">
+      <div class="job">
+        <h3>Especialista Integración Pleno</h3><div class="dept">Gerencia de Operaciones y Tecnología</div>
+        <div class="meta"><span class="chip">📍 Las Condes</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span><span class="chip rem">🏠 4 días remotos</span></div>
+        <a class="link" href="https://trabajaenbci.cl/offers/proceso/39532" target="_blank" rel="noopener">Ver oferta ↗</a>
+      </div>
+      <div class="job">
+        <h3>Ejecutivo Cuentas Factoring</h3><div class="dept">Banca Mayorista</div>
+        <div class="meta"><span class="chip">📍 Iquique</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span><span class="chip rem">🏠 1 días remotos</span></div>
+        <a class="link" href="https://trabajaenbci.cl/offers/proceso/38992" target="_blank" rel="noopener">Ver oferta ↗</a>
+      </div>
+      <div class="job">
+        <h3>Ejecutivo/a Integral - Playa Brava (Iquique)</h3><div class="dept">Banca Retail</div>
+        <div class="meta"><span class="chip">📍 Iquique</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span></div>
+        <a class="link" href="https://trabajaenbci.cl/offers/proceso/39531" target="_blank" rel="noopener">Ver oferta ↗</a>
+      </div>
+      <div class="job">
+        <h3>Ejecutivo/a Premier - Quillota (Reemplazo)</h3><div class="dept">Banca Retail</div>
+        <div class="meta"><span class="chip">📍 Quillota</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span></div>
+        <a class="link" href="https://trabajaenbci.cl/offers/proceso/39474" target="_blank" rel="noopener">Ver oferta ↗</a>
+      </div>
+      <div class="job">
+        <h3>SOCIO NEGOCIO GESTION PERSONAS SENIOR</h3><div class="dept">GESTION DE PERSONAS - AREAS SOCIO DE NEGOCIO</div>
+        <div class="meta"><span class="chip">📍 Las Condes</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span><span class="chip rem">🏠 3 días remotos</span></div>
+        <a class="link" href="https://trabajaenbci.cl/offers/proceso/39583" target="_blank" rel="noopener">Ver oferta ↗</a>
+      </div>
       <div class="job">
         <h3>Ejecutivo/a Pyme - Pyme Digital 2 (reemplazo pre-post natal)</h3><div class="dept">Banca Retail</div>
         <div class="meta"><span class="chip">📍 Santiago</span><span class="chip">1 día</span><span class="chip hot">🔥 Reciente</span><span class="chip rem">🏠 1 días remotos</span></div>
@@ -248,7 +283,7 @@
       </div>
       <div class="job">
         <h3>Cajero/a Servicio Clientes - San José de Maipo</h3><div class="dept">Operaciones en Sucursales</div>
-        <div class="meta"><span class="chip">📍 San José de Maipo</span><span class="chip">1 día</span><span class="chip hot">🔥 Reciente</span></div>
+        <div class="meta"><span class="chip">📍 San José de Maipo</span><span class="chip">0 días</span><span class="chip hot">🔥 Reciente</span></div>
         <a class="link" href="https://trabajaenbci.cl/offers/proceso/39322" target="_blank" rel="noopener">Ver oferta ↗</a>
       </div>
       <div class="job">
@@ -265,7 +300,7 @@
 
   <div class="panel">
     <div class="sec">ÚLTIMA ACTUALIZACIÓN</div>
-    <div class="status">22-12-2026, 01:39 pm · fuente: sitio oficial trabajaenbci.cl</div>
+    <div class="status">22-12-2026, 08:42 pm · fuente: sitio oficial trabajaenbci.cl</div>
     <div class="sec">PALABRAS CLAVE ACTIVAS</div>
     <div><span class="kw">redes</span><span class="kw">network</span><span class="kw">infraestructura</span><span class="kw">cloud</span><span class="kw">devops</span><span class="kw">SRE</span><span class="kw">integración</span><span class="kw">API</span><span class="kw">microservicios</span><span class="kw">ciberseguridad</span><span class="kw">monitoreo / NOC</span><span class="kw">plataforma</span><span class="kw">software</span><span class="kw">datos</span><span class="kw">VoIP / SIP</span><span class="kw">telecom</span></div>
     <div class="sec">ÁREAS OBJETIVO</div>
